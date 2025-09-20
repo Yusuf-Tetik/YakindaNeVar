@@ -1,0 +1,371 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--color-primary: #FFD100;
+	--color-secondary: #004B87;
+	--color-support: #0077C8;
+	--color-accent: #8B5CF6;
+	--color-success: #10B981;
+	--color-dark: #2B2B2B;
+	--color-light: #F5F5F5;
+}
+
+html, body, #__next {
+	height: 100%;
+}
+
+body {
+	background-color: #f8fafc;
+	color: var(--color-dark);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	min-height: 100vh;
+}
+
+.container-responsive {
+	max-width: 80rem; /* 7xl */
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: 1rem; /* px-4 */
+	padding-right: 1rem;
+}
+
+.card {
+	background: #ffffff;
+	border-radius: 1rem; /* rounded-xl */
+	border: 1px solid #e2e8f0;
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+	transition: all 0.3s ease;
+}
+
+.card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.btn-primary {
+	background: #FFD100;
+	color: #2B2B2B;
+	font-weight: 600;
+	padding: 0.625rem 1.5rem;
+	border-radius: 0.75rem;
+	border: none;
+	box-shadow: 0 2px 4px rgba(255, 209, 0, 0.3);
+	transition: all 0.2s ease;
+	position: relative;
+	overflow: hidden;
+}
+
+.btn-primary::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+	transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before {
+	left: 100%;
+}
+
+.btn-primary:hover { 
+	transform: translateY(-1px);
+	box-shadow: 0 4px 12px rgba(255, 209, 0, 0.4);
+	background: #FFDB33;
+}
+
+.btn-primary:active,
+.btn-primary:focus {
+	transform: translateY(0px);
+	background: #E6BC00;
+	box-shadow: 0 2px 4px rgba(230, 188, 0, 0.5), inset 0 2px 4px rgba(0, 0, 0, 0.1);
+	color: #2B2B2B;
+}
+
+.btn-secondary {
+	background: #004B87;
+	color: #ffffff;
+	font-weight: 600;
+	padding: 0.625rem 1.5rem;
+	border-radius: 0.75rem;
+	border: none;
+	box-shadow: 0 2px 4px rgba(0, 75, 135, 0.3);
+	transition: all 0.2s ease;
+	position: relative;
+	overflow: hidden;
+}
+
+.btn-secondary::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+	transition: left 0.5s ease;
+}
+
+.btn-secondary:hover::before {
+	left: 100%;
+}
+
+.btn-secondary:hover { 
+	transform: translateY(-1px);
+	box-shadow: 0 4px 12px rgba(0, 75, 135, 0.4);
+	background: #1E5A96;
+}
+
+.btn-secondary:active,
+.btn-secondary:focus,
+.btn-secondary.active {
+	transform: translateY(0px);
+	background: #003A6B !important;
+	box-shadow: 0 2px 4px rgba(0, 58, 107, 0.5), inset 0 2px 4px rgba(0, 0, 0, 0.1);
+	color: #FFFFFF !important;
+}
+
+.link {
+	color: var(--color-secondary);
+	text-underline-offset: 4px;
+}
+.link:hover { color: var(--color-support); text-decoration: underline; }
+
+/* FullCalendar Modern Theme */
+.fc-modern {
+	--fc-border-color: #e5e7eb; /* gray-200 */
+	--fc-page-bg-color: #ffffff;
+	--fc-neutral-text-color: #6b7280; /* gray-500 */
+	--fc-today-bg-color: rgba(255, 209, 0, 0.10);
+}
+
+.fc-modern .fc-toolbar { margin-bottom: 0.75rem; }
+
+.fc-modern .fc-toolbar-title { color: var(--color-secondary); font-weight: 700; font-size: 1.25rem; }
+
+.fc-modern .fc-button {
+	border-radius: 0.375rem;
+	padding: 0.375rem 0.75rem;
+	font-weight: 500;
+	transition: all .2s ease;
+	background: var(--color-secondary);
+	border-color: var(--color-secondary);
+	color: #fff;
+}
+
+.fc-modern .fc-button:hover {
+	filter: brightness(0.95);
+}
+
+/* Active/selected state should use primary yellow */
+.fc-modern .fc-button-active,
+.fc-modern .fc-button:active,
+.fc-modern .fc-button-primary.fc-button-active,
+.fc-modern .fc-button-primary:active,
+.fc-modern .fc-button-primary:not(:disabled).fc-button-active {
+	background: var(--color-primary) !important;
+	border-color: var(--color-primary) !important;
+	color: var(--color-dark) !important;
+}
+
+.fc-modern .fc-col-header-cell { background: #f9fafb; border-color: #e5e7eb; font-weight: 600; }
+
+.fc-modern .fc-theme-standard td,
+.fc-modern .fc-theme-standard th {
+	border-color: #f3f4f6; /* gray-100 */
+}
+
+.fc-modern .fc-daygrid-day-number,
+.fc-modern .fc-timegrid-slot-label { color: #6b7280; }
+
+.fc-modern .fc-event {
+	border: none !important;
+	background: #004B87 !important;
+	color: #ffffff !important;
+	border-radius: 6px;
+	box-shadow: 0 1px 3px rgba(0,75,135,0.2);
+	font-weight: 600 !important;
+}
+
+.fc-modern .fc-event:hover {
+	box-shadow: 0 2px 8px rgba(0,75,135,0.3);
+	transform: translateY(-1px);
+	transition: all .2s ease;
+	background: #1E5A96 !important;
+}
+
+.fc-modern .fc-day-today {
+	background-color: rgba(255, 209, 0, 0.08) !important;
+	border: 1px solid rgba(255, 209, 0, 0.2) !important;
+}
+
+.fc-modern .fc-daygrid-dot-event .fc-event-title { font-weight: 600; }
+
+.fc-modern .fc-event-title {
+	font-weight: 600 !important;
+	text-shadow: none !important;
+	color: inherit !important;
+}
+
+.fc-modern .fc-daygrid-dot-event { padding: 0.25rem 0.5rem; border-radius: 0.25rem; background: transparent; }
+
+/* Tüm etkinlikleri göster, +more linkini gizle */
+.fc-modern .fc-daygrid-more-link {
+	display: none !important;
+}
+
+/* Gün hücrelerinin yüksekliğini optimize et */
+.fc-modern .fc-daygrid-day {
+	min-height: 100px !important;
+	height: auto !important;
+}
+
+.fc-modern .fc-daygrid-day-frame {
+	min-height: 100px !important;
+	height: auto !important;
+}
+
+/* Event container'ların yükseklik kısıtlamasını kaldır */
+.fc-modern .fc-daygrid-day-events {
+	overflow: visible !important;
+	max-height: none !important;
+	margin-bottom: 0 !important;
+	position: relative !important;
+}
+
+/* Etkinliklerin görünümünü iyileştir */
+.fc-modern .fc-daygrid-event {
+	margin-bottom: 1px !important;
+	font-size: 0.75rem !important;
+	padding: 1px 3px !important;
+	line-height: 1.1 !important;
+	display: block !important;
+	width: 100% !important;
+	box-sizing: border-box !important;
+}
+
+.fc-modern .fc-daygrid-event-harness {
+	margin-bottom: 1px !important;
+}
+
+/* Takvim satırlarının yüksekliğini ayarla */
+.fc-modern .fc-daygrid-body tr {
+	height: 100px !important;
+}
+
+.fc-modern .fc-daygrid-body td {
+	vertical-align: top !important;
+	height: 100px !important;
+}
+
+/* Event listesi için daha fazla alan */
+.fc-modern .fc-daygrid-day-top {
+	flex-shrink: 0 !important;
+}
+
+/* Çok günlük etkinlikler için */
+.fc-modern .fc-daygrid-event.fc-event-start,
+.fc-modern .fc-daygrid-event.fc-event-end {
+	margin-bottom: 2px !important;
+}
+
+/* Takvim genel yükseklik ayarı */
+.fc-modern .fc-daygrid {
+	height: auto !important;
+}
+
+.fc-modern .fc-scrollgrid-sync-table {
+	height: auto !important;
+}
+
+/* Modern Glassmorphism Effects */
+.glass {
+	background: rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(20px);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+.glass-dark {
+	background: rgba(43, 43, 43, 0.8);
+	backdrop-filter: blur(20px);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Modern Input Styles */
+.input-modern {
+	background: rgba(255, 255, 255, 0.9);
+	backdrop-filter: blur(10px);
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	border-radius: 0.75rem;
+	padding: 0.75rem 1rem;
+	transition: all 0.3s ease;
+	font-size: 0.95rem;
+}
+
+.input-modern:focus {
+	outline: none;
+	border-color: var(--color-primary);
+	background: rgba(255, 255, 255, 1);
+	box-shadow: 0 0 0 3px rgba(255, 209, 0, 0.1);
+	transform: translateY(-1px);
+}
+
+/* Modern Navbar */
+.navbar-modern {
+	background: rgba(0, 75, 135, 0.95);
+	backdrop-filter: blur(20px);
+	border-bottom: 1px solid rgba(0, 75, 135, 0.3);
+	box-shadow: 0 2px 4px rgba(0, 75, 135, 0.2);
+}
+
+/* Modern Hero Gradient */
+.hero-gradient {
+	background: linear-gradient(135deg, 
+		rgba(255, 209, 0, 0.05) 0%, 
+		rgba(0, 75, 135, 0.03) 50%, 
+		rgba(0, 119, 200, 0.05) 100%);
+}
+
+/* Smooth Animations */
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.animate-fadeInUp {
+	animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes shimmer {
+	0% { transform: translateX(-100%); }
+	100% { transform: translateX(100%); }
+}
+
+.shimmer {
+	position: relative;
+	overflow: hidden;
+}
+
+.shimmer::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+	animation: shimmer 2s infinite;
+}
