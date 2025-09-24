@@ -30,19 +30,19 @@ declare namespace __next_route_internal_types__ {
 
   type StaticRoutes = 
     | `/`
+    | `/api/admin/events`
+    | `/api/admin/promote`
+    | `/api/admin/trainings`
+    | `/api/katilim-toggle`
+    | `/api/register`
     | `/admin`
     | `/admin/events`
     | `/admin/trainings`
     | `/events`
-    | `/api/admin/promote`
-    | `/api/admin/events`
-    | `/api/admin/trainings`
-    | `/api/katilim-toggle`
-    | `/api/register`
     | `/home`
+    | `/register`
     | `/login`
     | `/trainings`
-    | `/register`
   type DynamicRoutes<T extends string = string> = never
 
   type RouteImpl<T> = 
