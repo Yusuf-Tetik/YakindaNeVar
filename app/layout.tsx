@@ -6,8 +6,13 @@ import { Navbar } from '@/components/Navbar'
 import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
-	title: 'Yakında Neler Var',
+	title: 'Yakında Neler Var ?',
 	description: 'Etkinlik ve eğitim yönetimi portalı',
+	icons: {
+		icon: '/images/logo.png',
+		shortcut: '/images/logo.png',
+		apple: '/images/logo.png',
+	},
 }
 
 // TÜM UYGULAMANIN ANA ÇERÇEVESİ - Navbar, Footer (Auth Guard kaldırıldı - server-side kontrole geçtik)

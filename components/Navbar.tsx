@@ -129,7 +129,7 @@ export function Navbar() {
 						height={64} 
 						className="object-contain" 
 					/>
-					<span className="text-2xl font-bold text-white">Yakında Neler Var</span>
+					<span className="text-2xl font-bold text-white">Yakında Neler Var ?</span>
 				</Link>
 				{!isAuthPage && (
 					<div className="flex items-center gap-3">

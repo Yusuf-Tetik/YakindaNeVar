@@ -17,7 +17,7 @@ export function AdminTable<T extends { id: string }>(
 			<div className="overflow-x-auto">
 				<table className="min-w-full">
 					<thead>
-						<tr className="bg-gradient-to-r from-brand-orange to-brand-cyan">
+					<tr className="bg-gradient-to-r from-brand-blue to-brand-lightBlue">
 							{columns.map(col => (
 								<th key={String(col.key)} className="text-left px-6 py-4 font-semibold text-white text-sm uppercase tracking-wider">
 									{col.header}
@@ -76,8 +76,8 @@ export function AdminTable<T extends { id: string }>(
 									))}
 									<td className="px-6 py-4">
 										<div className="flex items-center gap-2">
-											<button 
-												className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-brand-orange to-brand-orangeLight text-brand-blue font-medium text-sm hover:shadow-lg hover:scale-105 transition-all duration-200"
+							<button 
+								className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-primary to-brand-yellow text-dark font-medium text-sm hover:shadow-lg hover:scale-105 transition-all duration-200"
 												onClick={() => onEdit(row)}
 											>
 												<svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -85,8 +85,8 @@ export function AdminTable<T extends { id: string }>(
 												</svg>
 												Düzenle
 											</button>
-											<button 
-												className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-red-500 to-red-600 text-white font-medium text-sm hover:shadow-lg hover:scale-105 transition-all duration-200"
+							<button 
+								className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-red-500 to-red-600 text-white font-medium text-sm hover:shadow-lg hover:scale-105 transition-all duration-200"
 												onClick={() => onDelete(row)}
 											>
 												<svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

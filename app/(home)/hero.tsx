@@ -4,7 +4,7 @@ export function Hero() {
 			<div className="absolute inset-0 shimmer opacity-30"></div>
 			<div className="flex-1 relative z-10">
 				<h1 className="text-3xl md:text-4xl font-bold text-secondary mb-3">
-					Yakında Neler Var
+					Yakında Neler Var ?
 				</h1>
 				<p className="text-lg text-gray-700 leading-relaxed">
 					Etkinliklere katılın, eğitimlerle gelişin. 

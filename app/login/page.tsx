@@ -34,7 +34,7 @@ export default function LoginPage() {
 				{/* Right Card Panel: title + description + login form */}
 				<div className="lg:col-span-5 flex items-center justify-center px-4">
 					<div className="w-full max-w-lg bg-white rounded-2xl shadow-xl p-8 md:p-10">
-						<h1 className="text-2xl font-bold text-secondary mb-3 text-center">Yakında Neler Var</h1>
+						<h1 className="text-2xl font-bold text-secondary mb-3 text-center">Yakında Neler Var ?</h1>
 						<p className="text-gray-600 text-sm mb-8 text-center">Etkinliklere katılın, eğitimlerle gelişin. Sosyal ve öğrenme deneyimi tek yerde.</p>
 						<h2 className="text-xl font-semibold text-secondary mb-5 text-center">Giriş Yap</h2>
 						<LoginForm />

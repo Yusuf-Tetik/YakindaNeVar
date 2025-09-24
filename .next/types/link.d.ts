@@ -33,16 +33,16 @@ declare namespace __next_route_internal_types__ {
     | `/admin`
     | `/admin/events`
     | `/admin/trainings`
-    | `/home`
+    | `/events`
     | `/api/admin/promote`
     | `/api/admin/events`
     | `/api/admin/trainings`
     | `/api/katilim-toggle`
     | `/api/register`
-    | `/events`
+    | `/home`
     | `/login`
-    | `/register`
     | `/trainings`
+    | `/register`
   type DynamicRoutes<T extends string = string> = never
 
   type RouteImpl<T> = 
