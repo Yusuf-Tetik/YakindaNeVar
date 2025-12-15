@@ -31,7 +31,7 @@ export function LoginForm() {
 	})
 
 	const onSubmit = async (values: FormValues) => {
-		// Admin mock: ayrı yol. Admin girisi regex disi calismali, bu yüzden login() içinde ele alınıyor.
+	
 		const res = await login({ email: values.email, password: values.password })
 		if (res.success) {
 			toast.success('Hoş geldiniz')

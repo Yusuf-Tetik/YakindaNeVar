@@ -7,17 +7,15 @@ const ADMIN_USER = 'admin'
 const ADMIN_PASS = 'TCYTETIK'
 const ADMIN_PASS_ALT = 'admin'
 
-const turkcellEmailRegex = /^[^@\s]+@turkcell\.com\.tr$/i
+
 const RELAX_EMAIL_DOMAIN = typeof process !== 'undefined' && process.env.NEXT_PUBLIC_RELAX_EMAIL_DOMAIN === 'true'
 
-// Mock/demoları devre dışı bırak - sadece gerçek Supabase auth kullan
 const ENABLE_AUTH_MOCK = false
 
 export async function login(params: { email: string; password: string }): Promise<LoginResult> {
 	const { email, password } = params
 
-	// Admin mock bypass (regex dışı da çalışmalı)
-	// admin/admin → admin; admin/TCYTETIK → normal user
+
 	if (ENABLE_AUTH_MOCK && email === ADMIN_USER && password === ADMIN_PASS_ALT) {
 		try {
 			if (typeof window !== 'undefined') {
@@ -46,10 +44,7 @@ export async function login(params: { email: string; password: string }): Promis
 		}
 	}
 
-	// Normal kullanıcı için önce domain kontrolü (geliştirmede gevşetilebilir)
-	if (!RELAX_EMAIL_DOMAIN && !turkcellEmailRegex.test(email)) {
-		return { success: false, error: 'Sadece turkcell.com.tr uzantılı e-posta kabul edilir' }
-	}
+	
 
 	// Supabase env varsa gerçek giriş dene, yoksa demo success
 	const supabase = createSupabaseClient()
